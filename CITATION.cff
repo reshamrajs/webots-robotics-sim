@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "webots-robotics-sim"
+abstract: "Webots robotics simulations: e-puck swarm with trajectory logging, and a lidar Pioneer 3-DX follow-the-gap navigator"
+authors:
+  - family-names: Shivwanshi
+    given-names: "Resham Raj"
+    affiliation: "School of Computer Science, UPES, Dehradun, India"
+repository-code: "https://github.com/reshamrajs/webots-robotics-sim"
+keywords:
+  - "e-puck"
+  - "lidar"
+  - "robotics"
+  - "simulation"
+  - "swarm-robotics"
+  - "webots"
